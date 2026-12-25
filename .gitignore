@@ -1,0 +1,46 @@
+# ===== Secrets =====
+*.env
+.env
+*.pem
+*.key
+*_credentials*
+
+# ===== Business Data (NEVER commit) =====
+*.csv
+!sample_*.csv
+!example_*.csv
+*.xlsx
+*.xls
+M*.csv
+M*_clean*.csv
+
+# ===== Model / Cache =====
+*.pkl
+*.joblib
+*.bin
+*.h5
+*.pt
+*.pth
+.cache/
+~/.cache/
+models_cache/
+
+# ===== Output =====
+*.png
+!docs/*.png
+*.jpg
+output/
+results/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# ===== OS =====
+.DS_Store
+.idea/
+.vscode/
+*.swp
